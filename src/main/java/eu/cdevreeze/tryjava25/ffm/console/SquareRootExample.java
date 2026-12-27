@@ -44,9 +44,9 @@ public class SquareRootExample {
     public static double getSquareRoot(double n) {
         Linker nativeLinker = Linker.nativeLinker();
 
-        SymbolLookup symbolLookup = nativeLinker.defaultLookup();
+        SymbolLookup stdlib = nativeLinker.defaultLookup();
         // See https://en.cppreference.com/c/numeric/math/sqrt
-        MemorySegment sqrtSymbol = symbolLookup.find("sqrt").orElseThrow();
+        MemorySegment sqrtSymbol = stdlib.find("sqrt").orElseThrow();
 
         FunctionDescriptor sqrtDescriptor = FunctionDescriptor.of(ValueLayout.JAVA_DOUBLE, ValueLayout.JAVA_DOUBLE);
 

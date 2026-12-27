@@ -47,9 +47,9 @@ public class StringLengthExample {
     public static long getStringLength(String str) {
         Linker nativeLinker = Linker.nativeLinker();
 
-        SymbolLookup symbolLookup = nativeLinker.defaultLookup();
+        SymbolLookup stdlib = nativeLinker.defaultLookup();
         // See https://en.cppreference.com/c/string/byte/strlen
-        MemorySegment strLenSymbol = symbolLookup.find("strlen").orElseThrow();
+        MemorySegment strLenSymbol = stdlib.find("strlen").orElseThrow();
 
         // The string argument is a pointer to (byte) char (the first char in the array), so an ADDRESS
         FunctionDescriptor strLenDescriptor = FunctionDescriptor.of(ValueLayout.JAVA_LONG, ValueLayout.ADDRESS);
