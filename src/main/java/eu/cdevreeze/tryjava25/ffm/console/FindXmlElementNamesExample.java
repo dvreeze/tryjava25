@@ -42,7 +42,7 @@ import javax.xml.namespace.QName;
  * <a href="https://askubuntu.com/questions/1330954/header-file-path">header file path libxml2</a>.
  * <p>
  * After that, I needed to use "jextract" to generate the FFM artifacts (memory layouts, method handles etc.)
- * for this "libxml2(-dev)" C library. In my case:
+ * for this "libxml2(-dev)" C library. In my case, after putting "jextract-25" under directory "./jextract":
  * {@snippet lang=sh :
  * jextract/jextract-25/bin/jextract \
  *   -l :/usr/lib/x86_64-linux-gnu/libxml2.so.2 \
