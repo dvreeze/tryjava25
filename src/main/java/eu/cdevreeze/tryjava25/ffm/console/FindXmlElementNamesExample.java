@@ -62,7 +62,7 @@ import javax.xml.namespace.QName;
  *}
  * For more on "jextract", see
  * <a href="https://docs.oracle.com/en/java/javase/25/core/call-native-functions-jextract.html">jextract</a>.
- * For "jextract" on IBM Semery (which I did not use), see
+ * For "jextract" on IBM Semeru (which I did not use), see
  * <a href="https://www.ibm.com/docs/en/semeru-runtime-ce-z/25.0.0?topic=reference-semeru-jextract-user-guide">jextract on Semeru</a>.
  * <p>
  * For more on "libxml2" from a developer standpoint ("Java programmer using FFM against C libraries"), see
