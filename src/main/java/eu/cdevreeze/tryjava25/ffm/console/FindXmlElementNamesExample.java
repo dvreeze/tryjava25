@@ -18,10 +18,10 @@ package eu.cdevreeze.tryjava25.ffm.console;
 
 import module java.base;
 import com.google.common.base.Preconditions;
-import eu.cdevreeze.tryjava25.ffm.generated.parser_h;
-import eu.cdevreeze.tryjava25.ffm.generated.tree_h;
-import eu.cdevreeze.tryjava25.ffm.generated.xmlNode;
-import eu.cdevreeze.tryjava25.ffm.generated.xmlNs;
+import eu.cdevreeze.tryjava25.ffm.generated.libxml2.parser_h;
+import eu.cdevreeze.tryjava25.ffm.generated.libxml2.tree_h;
+import eu.cdevreeze.tryjava25.ffm.generated.libxml2.xmlNode;
+import eu.cdevreeze.tryjava25.ffm.generated.libxml2.xmlNs;
 
 import javax.xml.namespace.QName;
 
@@ -46,17 +46,17 @@ import javax.xml.namespace.QName;
  * {@snippet lang=sh :
  * jextract/jextract-25/bin/jextract \
  *   -l :/usr/lib/x86_64-linux-gnu/libxml2.so.2 \
- *   --output ./src/main/java \
- *   -t eu.cdevreeze.tryjava25.ffm.generated \
+ *   --output ./generated/src/main/java \
+ *   -t eu.cdevreeze.tryjava25.ffm.generated.libxml2 \
  *   -I /usr/include/libxml2/ \
- *   /usr/include/libxml2/libxml/tree.h *
+ *   /usr/include/libxml2/libxml/tree.h
  *}
  * and
  * {@snippet lang=sh :
  * jextract/jextract-25/bin/jextract \
  *   -l :/usr/lib/x86_64-linux-gnu/libxml2.so.2 \
- *   --output ./src/main/java \
- *   -t eu.cdevreeze.tryjava25.ffm.generated \
+ *   --output ./generated/src/main/java \
+ *   -t eu.cdevreeze.tryjava25.ffm.generated.libxml2 \
  *   -I /usr/include/libxml2/ \
  *   /usr/include/libxml2/libxml/parser.h
  *}
