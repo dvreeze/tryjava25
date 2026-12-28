@@ -99,6 +99,13 @@ public class FindXmlElementNamesExample {
                 .sorted(Map.Entry.comparingByValue(Comparator.reverseOrder()))
                 .forEach(kv -> System.out.printf("Element name %s occurred %d times%n", kv.getKey(), kv.getValue()));
         System.out.flush();
+
+        System.out.println();
+        System.out.printf(
+                "Total element count: %d%n",
+                elementNameCounts.values().stream().mapToInt(Integer::intValue).sum()
+        );
+        System.out.flush();
     }
 
     public static Map<QName, Integer> parseDocumentAndFindElementNameCounts(Path documentPath) {
