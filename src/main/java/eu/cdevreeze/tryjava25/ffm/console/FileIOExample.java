@@ -19,6 +19,7 @@ package eu.cdevreeze.tryjava25.ffm.console;
 import module java.base;
 import com.google.common.base.Preconditions;
 
+import static eu.cdevreeze.tryjava25.ffm.generated.corelibs.stdio_h.stdio_h.*;
 import static eu.cdevreeze.tryjava25.ffm.generated.corelibs.string_h.string_h.strchr;
 
 /**
