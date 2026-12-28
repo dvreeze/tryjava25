@@ -170,11 +170,8 @@ public class LibXml2Example {
 
             accElementNodes.add(element);
 
-            if (childElementCount == 0) {
-                return;
-            } else {
+            if (childElementCount != 0) {
                 Preconditions.checkState(childElementCount >= 1);
-                long cnt = 1L;
 
                 MemorySegment childElement = (MemorySegment) xmlFirstElementChildMethod.invokeExact(element);
 
