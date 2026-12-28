@@ -43,23 +43,23 @@ import javax.xml.namespace.QName;
  * <p>
  * After that, I needed to use "jextract" to generate the FFM artifacts (memory layouts, method handles etc.)
  * for this "libxml2(-dev)" C library. In my case:
- * <pre>
+ * {@snippet lang=sh :
  * jextract/jextract-25/bin/jextract \
  *   -l :/usr/lib/x86_64-linux-gnu/libxml2.so.2 \
  *   --output ./src/main/java \
  *   -t eu.cdevreeze.tryjava25.ffm.generated \
  *   -I /usr/include/libxml2/ \
- *   /usr/include/libxml2/libxml/tree.h
- * </pre>
+ *   /usr/include/libxml2/libxml/tree.h *
+ *}
  * and
- * <pre>
+ * {@snippet lang=sh :
  * jextract/jextract-25/bin/jextract \
  *   -l :/usr/lib/x86_64-linux-gnu/libxml2.so.2 \
  *   --output ./src/main/java \
  *   -t eu.cdevreeze.tryjava25.ffm.generated \
  *   -I /usr/include/libxml2/ \
  *   /usr/include/libxml2/libxml/parser.h
- * </pre>
+ *}
  * For more on "jextract", see
  * <a href="https://docs.oracle.com/en/java/javase/25/core/call-native-functions-jextract.html">jextract</a>.
  * For "jextract" on IBM Semery (which I did not use), see
